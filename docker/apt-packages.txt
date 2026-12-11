@@ -1,0 +1,14 @@
+python3.12
+python3.12-venv
+python3.12-dev
+git
+ffmpeg=7:6.1.1-3ubuntu5
+libavcodec60=7:6.1.1-3ubuntu5
+libavdevice60=7:6.1.1-3ubuntu5
+libavfilter9=7:6.1.1-3ubuntu5
+libavformat60=7:6.1.1-3ubuntu5
+libavutil58=7:6.1.1-3ubuntu5
+libpostproc57=7:6.1.1-3ubuntu5
+libswresample4=7:6.1.1-3ubuntu5
+libswscale7=7:6.1.1-3ubuntu5
+libsoxr0=0.1.3-4build3

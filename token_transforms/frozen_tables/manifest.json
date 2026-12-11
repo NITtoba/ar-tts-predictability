@@ -1,0 +1,420 @@
+{
+  "format": "kanade_dose_v1",
+  "levels": [
+    8,
+    8,
+    8,
+    5,
+    5
+  ],
+  "sources": {
+    "train": {
+      "path": "/workspace/emilia_split_v1/d0/train",
+      "split": null,
+      "rows_available": 1319699,
+      "rows_used": 10000,
+      "tokens_sha256": "e301c8d0248be485bb9bb11af90cccf9f91f95aa57521af353a5296c79b0eccd"
+    },
+    "validation": {
+      "path": "/workspace/emilia_split_v1/d0/heldout",
+      "split": null,
+      "rows_available": 4124,
+      "rows_used": 500,
+      "tokens_sha256": "c166ed59fa7dfca0ca2e1ff68fba6697262ffa382ee495dcfdfc10bfc0638e4f"
+    }
+  },
+  "settings": {
+    "reset_period": 32,
+    "coordinate_passes": 2,
+    "static_seed": 43,
+    "fit_split": "train",
+    "objective": "empirical full-token bigram conditional entropy (natural log)"
+  },
+  "fit": {
+    "coefficients": [
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "baseline": {
+      "active_codes": 12757,
+      "unigram_entropy": 9.073300312689302,
+      "unigram_perplexity": 8719.352963263053,
+      "bigram_cond_entropy": 5.161872904086911,
+      "bigram_cond_perplexity": 174.4909545810011,
+      "same_transition_rate": 0.00513844032369271,
+      "mean_sequence_length": 180.1205,
+      "num_sequences": 10000,
+      "total_tokens": 1801205,
+      "total_bigrams": 1791205
+    },
+    "shared": {
+      "coefficients": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "metrics": {
+        "active_codes": 12800,
+        "unigram_entropy": 9.441799166766206,
+        "unigram_perplexity": 12604.373889202943,
+        "bigram_cond_entropy": 4.938051600376516,
+        "bigram_cond_perplexity": 139.49818638834518,
+        "same_transition_rate": 0.00040196404096683516,
+        "mean_sequence_length": 180.1205,
+        "num_sequences": 10000,
+        "total_tokens": 1801205,
+        "total_bigrams": 1791205
+      }
+    },
+    "metrics": {
+      "active_codes": 12800,
+      "unigram_entropy": 9.44407737330523,
+      "unigram_perplexity": 12633.12199084011,
+      "bigram_cond_entropy": 4.937701599010379,
+      "bigram_cond_perplexity": 139.44937037586942,
+      "same_transition_rate": 0.00043322791081981123,
+      "mean_sequence_length": 180.1205,
+      "num_sequences": 10000,
+      "total_tokens": 1801205,
+      "total_bigrams": 1791205
+    },
+    "history": [
+      {
+        "pass": 1,
+        "axis": 0,
+        "coefficients": [
+          4,
+          5
+        ],
+        "bigram_cond_entropy": 4.937969243744626
+      },
+      {
+        "pass": 1,
+        "axis": 1,
+        "coefficients": [
+          6,
+          3
+        ],
+        "bigram_cond_entropy": 4.937969243744626
+      },
+      {
+        "pass": 1,
+        "axis": 2,
+        "coefficients": [
+          2,
+          3
+        ],
+        "bigram_cond_entropy": 4.937746381966034
+      },
+      {
+        "pass": 1,
+        "axis": 3,
+        "coefficients": [
+          4,
+          2
+        ],
+        "bigram_cond_entropy": 4.937701599010379
+      },
+      {
+        "pass": 1,
+        "axis": 4,
+        "coefficients": [
+          3,
+          3
+        ],
+        "bigram_cond_entropy": 4.937701599010379
+      },
+      {
+        "pass": 2,
+        "axis": 0,
+        "coefficients": [
+          4,
+          5
+        ],
+        "bigram_cond_entropy": 4.937701599010379
+      },
+      {
+        "pass": 2,
+        "axis": 1,
+        "coefficients": [
+          6,
+          3
+        ],
+        "bigram_cond_entropy": 4.937701599010379
+      },
+      {
+        "pass": 2,
+        "axis": 2,
+        "coefficients": [
+          2,
+          3
+        ],
+        "bigram_cond_entropy": 4.937701599010379
+      },
+      {
+        "pass": 2,
+        "axis": 3,
+        "coefficients": [
+          4,
+          2
+        ],
+        "bigram_cond_entropy": 4.937701599010379
+      },
+      {
+        "pass": 2,
+        "axis": 4,
+        "coefficients": [
+          3,
+          3
+        ],
+        "bigram_cond_entropy": 4.937701599010379
+      }
+    ],
+    "evaluations": 763
+  },
+  "tables": {
+    "d1": {
+      "file": "d1.json",
+      "sha256": "2017e6a186799bc2170e962bde18a4686b6e6a91580c3c3318fba6204d343d6c"
+    },
+    "i1": {
+      "file": "i1.json",
+      "sha256": "c862315be14c27e5852d91447b4f05b7c92a14a6b15af215b3c9c3ad7c1073f7"
+    },
+    "i2": {
+      "file": "i2.json",
+      "sha256": "e5b69ae325fa1420d884c2993b076f8efed21e1ed8118d2971907fd2e1b4c7b3"
+    },
+    "i3": {
+      "file": "i3.json",
+      "sha256": "2c1b29617b5c568d23c6f71d4704aa0e4b474c03119e0056c9c9dbdef94796bd"
+    },
+    "d2": {
+      "file": "d2.json",
+      "sha256": "28713f9fa84db56d8f648202efb3b639bf039fa26e1e1a766b27f64c730ef768"
+    },
+    "static": {
+      "file": "static.json",
+      "sha256": "daa938abdfe9b8a2c71aed035970f36a9eb4d3060d75f670454b8fc411931064"
+    }
+  },
+  "metrics": {
+    "d0": {
+      "train": {
+        "active_codes": 12757,
+        "unigram_entropy": 9.073300312689302,
+        "unigram_perplexity": 8719.352963263053,
+        "bigram_cond_entropy": 5.161872904086911,
+        "bigram_cond_perplexity": 174.4909545810011,
+        "same_transition_rate": 0.00513844032369271,
+        "mean_sequence_length": 180.1205,
+        "num_sequences": 10000,
+        "total_tokens": 1801205,
+        "total_bigrams": 1791205
+      },
+      "validation": {
+        "active_codes": 11599,
+        "unigram_entropy": 9.008658087418283,
+        "unigram_perplexity": 8173.5457286292185,
+        "bigram_cond_entropy": 2.4000306293795584,
+        "bigram_cond_perplexity": 11.0235140188657,
+        "same_transition_rate": 0.005259639933816197,
+        "mean_sequence_length": 183.522,
+        "num_sequences": 500,
+        "total_tokens": 91761,
+        "total_bigrams": 91261
+      }
+    },
+    "d1": {
+      "train": {
+        "active_codes": 12800,
+        "unigram_entropy": 9.281892571031683,
+        "unigram_perplexity": 10741.74220117649,
+        "bigram_cond_entropy": 5.066819521146098,
+        "bigram_cond_perplexity": 158.66888096791982,
+        "same_transition_rate": 0.001825028402667478,
+        "mean_sequence_length": 180.1205,
+        "num_sequences": 10000,
+        "total_tokens": 1801205,
+        "total_bigrams": 1791205
+      },
+      "validation": {
+        "active_codes": 12387,
+        "unigram_entropy": 9.212781164128868,
+        "unigram_perplexity": 10024.43773310821,
+        "bigram_cond_entropy": 2.205875456699826,
+        "bigram_cond_perplexity": 9.078195657206344,
+        "same_transition_rate": 0.00186278914322657,
+        "mean_sequence_length": 183.522,
+        "num_sequences": 500,
+        "total_tokens": 91761,
+        "total_bigrams": 91261
+      }
+    },
+    "i1": {
+      "train": {
+        "active_codes": 12800,
+        "unigram_entropy": 9.364573598076966,
+        "unigram_perplexity": 11667.629746273225,
+        "bigram_cond_entropy": 5.00909153515166,
+        "bigram_cond_perplexity": 149.76861480574516,
+        "same_transition_rate": 0.0010545973241477106,
+        "mean_sequence_length": 180.1205,
+        "num_sequences": 10000,
+        "total_tokens": 1801205,
+        "total_bigrams": 1791205
+      },
+      "validation": {
+        "active_codes": 12557,
+        "unigram_entropy": 9.294906504665803,
+        "unigram_perplexity": 10882.448104085976,
+        "bigram_cond_entropy": 2.125940457056183,
+        "bigram_cond_perplexity": 8.380775542555957,
+        "same_transition_rate": 0.001095758319545041,
+        "mean_sequence_length": 183.522,
+        "num_sequences": 500,
+        "total_tokens": 91761,
+        "total_bigrams": 91261
+      }
+    },
+    "i2": {
+      "train": {
+        "active_codes": 12800,
+        "unigram_entropy": 9.433034604106114,
+        "unigram_perplexity": 12494.384771805862,
+        "bigram_cond_entropy": 4.9476687397314425,
+        "bigram_cond_perplexity": 140.84623166627657,
+        "same_transition_rate": 0.0006247191136692896,
+        "mean_sequence_length": 180.1205,
+        "num_sequences": 10000,
+        "total_tokens": 1801205,
+        "total_bigrams": 1791205
+      },
+      "validation": {
+        "active_codes": 12772,
+        "unigram_entropy": 9.362542707827814,
+        "unigram_perplexity": 11643.958116168347,
+        "bigram_cond_entropy": 2.0583854302259867,
+        "bigram_cond_perplexity": 7.833312165689802,
+        "same_transition_rate": 0.0005369215765770702,
+        "mean_sequence_length": 183.522,
+        "num_sequences": 500,
+        "total_tokens": 91761,
+        "total_bigrams": 91261
+      }
+    },
+    "i3": {
+      "train": {
+        "active_codes": 12800,
+        "unigram_entropy": 9.416176189105432,
+        "unigram_perplexity": 12285.514803270744,
+        "bigram_cond_entropy": 4.963486022691961,
+        "bigram_cond_perplexity": 143.0917485380473,
+        "same_transition_rate": 0.0006247191136692896,
+        "mean_sequence_length": 180.1205,
+        "num_sequences": 10000,
+        "total_tokens": 1801205,
+        "total_bigrams": 1791205
+      },
+      "validation": {
+        "active_codes": 12747,
+        "unigram_entropy": 9.343203953621947,
+        "unigram_perplexity": 11420.9418509413,
+        "bigram_cond_entropy": 2.076982150650543,
+        "bigram_cond_perplexity": 7.980349046360273,
+        "same_transition_rate": 0.000613624658945223,
+        "mean_sequence_length": 183.522,
+        "num_sequences": 500,
+        "total_tokens": 91761,
+        "total_bigrams": 91261
+      }
+    },
+    "d2": {
+      "train": {
+        "active_codes": 12800,
+        "unigram_entropy": 9.44407737330523,
+        "unigram_perplexity": 12633.12199084011,
+        "bigram_cond_entropy": 4.937701599010379,
+        "bigram_cond_perplexity": 139.44937037586942,
+        "same_transition_rate": 0.00043322791081981123,
+        "mean_sequence_length": 180.1205,
+        "num_sequences": 10000,
+        "total_tokens": 1801205,
+        "total_bigrams": 1791205
+      },
+      "validation": {
+        "active_codes": 12779,
+        "unigram_entropy": 9.373710093198733,
+        "unigram_perplexity": 11774.719455890792,
+        "bigram_cond_entropy": 2.0466486571798317,
+        "bigram_cond_perplexity": 7.7419117806013436,
+        "same_transition_rate": 0.00035064266225441317,
+        "mean_sequence_length": 183.522,
+        "num_sequences": 500,
+        "total_tokens": 91761,
+        "total_bigrams": 91261
+      }
+    },
+    "static": {
+      "train": {
+        "active_codes": 12757,
+        "unigram_entropy": 9.073300312689302,
+        "unigram_perplexity": 8719.352963263053,
+        "bigram_cond_entropy": 5.161872904086911,
+        "bigram_cond_perplexity": 174.4909545810011,
+        "same_transition_rate": 0.00513844032369271,
+        "mean_sequence_length": 180.1205,
+        "num_sequences": 10000,
+        "total_tokens": 1801205,
+        "total_bigrams": 1791205
+      },
+      "validation": {
+        "active_codes": 11599,
+        "unigram_entropy": 9.008658087418283,
+        "unigram_perplexity": 8173.5457286292185,
+        "bigram_cond_entropy": 2.4000306293795584,
+        "bigram_cond_perplexity": 11.0235140188657,
+        "same_transition_rate": 0.005259639933816197,
+        "mean_sequence_length": 183.522,
+        "num_sequences": 500,
+        "total_tokens": 91761,
+        "total_bigrams": 91261
+      }
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "data": {
+    "train": 89000,
+    "dev": 1000,
+    "heldout": 500
+  },
+  "seed": 42,
+  "epochs": 8,
+  "device": "cuda",
+  "levels": [
+    8,
+    8,
+    8,
+    5,
+    5
+  ],
+  "vocab_size": 12800,
+  "results": {
+    "d0": {
+      "heldout_ppl2_plugin": 11.0235140188657,
+      "gru_flat": {
+        "mode": "flat",
+        "held_nll": 7.559253901584467,
+        "held_ppl": 1918.4136538984278,
+        "bps_learn": 272.64245291591146,
+        "dev_nll": 7.411759006448219,
+        "epochs_run": 8,
+        "seconds": 82.4
+      }
+    },
+    "d1": {
+      "heldout_ppl2_plugin": 9.078195657206344,
+      "gru_flat": {
+        "mode": "flat",
+        "held_nll": 8.547424248857672,
+        "held_ppl": 5153.46327825241,
+        "bps_learn": 308.2831644050259,
+        "dev_nll": 8.439986269146294,
+        "epochs_run": 8,
+        "seconds": 82.2
+      }
+    },
+    "i1": {
+      "heldout_ppl2_plugin": 8.380775542555957,
+      "gru_flat": {
+        "mode": "flat",
+        "held_nll": 9.033450676493793,
+        "held_ppl": 8378.72200514846,
+        "bps_learn": 325.81286232731617,
+        "dev_nll": 8.959475340162944,
+        "epochs_run": 8,
+        "seconds": 82.1
+      }
+    },
+    "i2": {
+      "heldout_ppl2_plugin": 7.833312165689802,
+      "gru_flat": {
+        "mode": "flat",
+        "held_nll": 9.297150309277786,
+        "held_ppl": 10906.893606540927,
+        "bps_learn": 335.3238161398589,
+        "dev_nll": 9.250955113655964,
+        "epochs_run": 6,
+        "seconds": 61.4
+      }
+    },
+    "i3": {
+      "heldout_ppl2_plugin": 7.980349046360273,
+      "gru_flat": {
+        "mode": "flat",
+        "held_nll": 9.300983580061581,
+        "held_ppl": 10948.782918389152,
+        "bps_learn": 335.462072158613,
+        "dev_nll": 9.265681732753961,
+        "epochs_run": 6,
+        "seconds": 61.8
+      }
+    },
+    "d2": {
+      "heldout_ppl2_plugin": 7.7419117806013436,
+      "gru_flat": {
+        "mode": "flat",
+        "held_nll": 9.403610420935559,
+        "held_ppl": 12132.103754849482,
+        "bps_learn": 339.1635530183877,
+        "dev_nll": 9.382214717347807,
+        "epochs_run": 5,
+        "seconds": 51.4
+      }
+    },
+    "static": {
+      "heldout_ppl2_plugin": 11.0235140188657,
+      "gru_flat": {
+        "mode": "flat",
+        "held_nll": 7.552100739910805,
+        "held_ppl": 1904.7398944855593,
+        "bps_learn": 272.3844571440797,
+        "dev_nll": 7.408945771572641,
+        "epochs_run": 8,
+        "seconds": 82.2
+      }
+    }
+  }
+}

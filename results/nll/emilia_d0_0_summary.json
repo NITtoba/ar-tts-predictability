@@ -1,0 +1,28 @@
+{
+ "protocol": "emilia_heldout_nll_v1",
+ "run": "emilia_d0_0",
+ "model": "output_dirs/pre-trained_d0_0/model",
+ "heldout": "emilia_split_v1/d0/heldout",
+ "split_manifest_heldout_indices_sha256": "d236bdd8e84f879080f5ac63487f0fd9a9fd26822331b4474a106e7dad19ec4a",
+ "script_sha256": "afe96631b285bb66d53fa59e7b3ae6b76d8daa636020a297aadec360d5a434ef",
+ "limit": null,
+ "skipped_too_long": [],
+ "seconds": 4.9,
+ "n_utterances": 4124,
+ "primary_nll_micro": 5.758410303270397,
+ "primary_nll_micro_ci95": [
+  5.7352262599918165,
+  5.7811567484000275
+ ],
+ "primary_nll_macro": 5.760813417766861,
+ "all_label_nll_micro": 5.701187623812958,
+ "tokens_primary": 821761,
+ "semantic_nll_micro": 5.783679071779132,
+ "tokens_semantic": 817637,
+ "end_semantic_nll_micro": 0.7485460750509648,
+ "tokens_end_semantic": 4124,
+ "marker_nll_micro": 7.047043639245819e-06,
+ "tokens_marker": 4124,
+ "eos_nll_micro": 4.014965015868187e-08,
+ "tokens_eos": 4124
+}

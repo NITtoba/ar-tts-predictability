@@ -1,0 +1,23 @@
+{
+ "protocol": "emilia_heldout_v1",
+ "created_by_script": "make_emilia_heldout.py",
+ "seed": 20261008,
+ "fraction": 0.01,
+ "text_column": "text",
+ "text_normalization": "NFKC + remove all whitespace",
+ "base_rows": 1323823,
+ "drawn": 13238,
+ "removed_duplicate_text": 9114,
+ "heldout_rows": 4124,
+ "heldout_indices_sha256": "d236bdd8e84f879080f5ac63487f0fd9a9fd26822331b4474a106e7dad19ec4a",
+ "heldout_text_md5_sha256": "3a3de16a7e621414866368907d7ce13809048dae601f1c518c627aeca1e9741c",
+ "datasets": {
+  "d0": {
+   "rows": 1323823,
+   "path": "./tts-dataset_emilia",
+   "split": "train",
+   "train_rows": 1319699,
+   "heldout_rows": 4124
+  }
+ }
+}

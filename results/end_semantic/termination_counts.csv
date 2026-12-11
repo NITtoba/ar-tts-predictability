@@ -1,0 +1,9 @@
+condition,n_total,audio_unfinished_count,eos_unreached_count
+d0,300,0,6
+d1,300,0,22
+d2,300,0,0
+i1,300,0,25
+i2,300,0,43
+i3,300,0,1
+static,300,0,2
+total,2100,0,99

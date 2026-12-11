@@ -1,0 +1,92 @@
+# ベースモデルの指定
+base_model: 2121-8/ar-tts-predictability-initial-checkpoint
+revision_of_model: 0edfadaa85ad9c06d964ce842917e0a2fbf88534
+
+# チェックポイントから自動再開するかどうか
+auto_resume_from_checkpoints: false
+
+# 量子化設定（メモリ削減のため8bit/4bitで読み込むか）
+load_in_8bit: false
+load_in_4bit: false
+# モデル読み込み時の厳密性チェック
+strict: false
+
+# Ligerプラグインによる最適化の有効化（高速化・メモリ効率化）
+plugins:
+  - axolotl.integrations.liger.LigerPlugin
+
+# Liger最適化の各種設定（全てtrueで最大限の最適化を適用）
+liger_rope: true                          # RoPE（位置エンコーディング）の最適化
+liger_rms_norm: true                      # RMSNormの最適化
+liger_glu_activation: true                # GLU活性化関数の最適化
+liger_layer_norm: true                    # LayerNormの最適化
+liger_fused_linear_cross_entropy: true    # 線形層とクロスエントロピーの融合最適化
+
+# 学習データセットの設定（複数のJSONLファイルを指定可能）
+datasets:
+  - path: ./emilia_split_v1/i1/train
+    type: semantic-only
+    audio_column: local_tokens
+    text_columns: text
+    drop_empty: true
+    no_space: true
+    ruby_dropout_scheduler: cosine
+    ruby_dropout_start_prob: 0.0
+    ruby_dropout_end_prob: 0.5
+
+
+# 検証データセットのサイズ（0の場合は検証セットを使用しない）
+val_set_size: 0
+
+# モデルと前処理データの出力先
+output_dir: ./output_dirs/pre-trained_i1_0/model                    # 学習済みモデルの保存先
+dataset_prepared_path: ./output_dirs/pre-trained_i1_0/prepared      # 前処理済みデータセットの保存先
+num_dataset_shards_to_save: 5                       # データセットを分割して保存する数
+
+# データローディングの最適化設定
+sample_packing: true              # 複数サンプルを1つのシーケンスにパッキング（効率的な学習を実現）
+pad_to_sequence_len: true         # シーケンス長までパディング
+sequence_len: 4096                # 最大シーケンス長
+
+# Flash Attentionの有効化（Attentionメカニズムの高速化）
+flash_attention: true
+
+# 精度とコンパイル設定
+bf16: true                        # BFloat16精度を使用（メモリ削減と高速化）
+torch_compile: false              # PyTorchのコンパイル最適化を有効化
+
+# Weights & Biasesログ設定（学習の進捗を追跡）
+wandb_project: codec-paper-TTS        # W&Bのプロジェクト名
+wandb_entity:                     # W&Bのエンティティ名
+wandb_watch:                      # モデルの監視設定
+wandb_name:                       # 実行名
+wandb_log_model:                  # モデルのログ設定
+
+# ===== 主要な学習パラメーター =====
+gradient_accumulation_steps: 1    # 勾配蓄積ステップ数
+micro_batch_size: 16              # 各GPUでの1回あたりのバッチサイズ
+num_epochs: 10                     # 学習エポック数
+
+# オプティマイザー設定
+optimizer: adamw_torch_fused      # AdamWの融合版
+adam_beta1: 0.9                   # Adamのβ1パラメータ
+adam_beta2: 0.99                  # Adamのβ2パラメータ
+
+# 学習率スケジューラー設定
+lr_scheduler: cosine              # コサインアニーリングスケジューラー
+learning_rate: 2e-4               # 初期学習率
+warmup_ratio: 0.03                # ウォームアップ期間の割合（総ステップの3%）
+weight_decay: 0.01                # 重み減衰（正則化パラメータ）
+cosine_min_lr_ratio: 0.05         # 最小学習率の割合（終了時は初期LRの5%）
+cosine_constant_lr_ratio: 0       # 定数学習率期間の割合
+
+# チェックポイント保存設定
+save_only_model: false             # モデルのみを保存（オプティマイザー状態は保存しない）
+
+resume_from_checkpoint:           # チェックポイントから再開する場合のパス
+logging_steps: 1                  # ログを出力するステップ間隔
+
+save_steps: 1000000                  # チェックポイントを保存するステップ間隔
+save_total_limit: 20              # 保存するチェックポイントの最大数
+
+seed: 0

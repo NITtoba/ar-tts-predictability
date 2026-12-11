@@ -1,0 +1,77 @@
+{
+  "formula": "failure ~ nll_z + C(subset) + text_length_z",
+  "random_effects": {
+    "text": "0 + C(text_id)",
+    "run": "0 + C(run)"
+  },
+  "family": "binomial",
+  "link": "logit",
+  "method": "variational Bayes",
+  "nll_metric": "primary_nll_micro",
+  "n_observations": 2100,
+  "n_models": 21,
+  "n_texts": 100,
+  "standardization": {
+    "nll": {
+      "mean": 6.381854180342387,
+      "sd": 0.5696124272133505
+    },
+    "text_length": {
+      "mean": 35.16,
+      "sd": 13.09176840613979
+    }
+  },
+  "text_length_unit": "characters (original input text)",
+  "fe_p": 2.0,
+  "vcp_p": 1.0,
+  "seed": 0,
+  "converged": true,
+  "fixed_effects": {
+    "Intercept": {
+      "posterior_mean": -0.5446988968726171,
+      "posterior_sd": 0.06909921999736299,
+      "odds_ratio": 0.5800164018019606,
+      "odds_ratio_credible_interval_95": [
+        0.5065506909626288,
+        0.6641369410038231
+      ]
+    },
+    "C(subset)[T.repetition]": {
+      "posterior_mean": 4.01224680751439,
+      "posterior_sd": 0.11507817379130021,
+      "odds_ratio": 55.27091426561941,
+      "odds_ratio_credible_interval_95": [
+        44.11049480052265,
+        69.25503732325521
+      ]
+    },
+    "nll_z": {
+      "posterior_mean": 1.9436404651415549,
+      "posterior_sd": 0.0800724366905318,
+      "odds_ratio": 6.98413022909827,
+      "odds_ratio_credible_interval_95": [
+        5.969728046839721,
+        8.170904046931682
+      ]
+    },
+    "text_length_z": {
+      "posterior_mean": -0.024974839683442048,
+      "posterior_sd": 0.06630570905176056,
+      "odds_ratio": 0.9753344514431699,
+      "odds_ratio_credible_interval_95": [
+        0.8564737228320766,
+        1.1106905755688432
+      ]
+    }
+  },
+  "random_effects_log_sd": {
+    "text": {
+      "posterior_mean": 0.32787213108858304,
+      "posterior_sd": 0.07041979402830703
+    },
+    "run": {
+      "posterior_mean": -1.8990055101107794,
+      "posterior_sd": 0.1597150770418598
+    }
+  }
+}

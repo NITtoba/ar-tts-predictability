@@ -1,0 +1,73 @@
+{
+  "nll_metric": "primary_nll_micro",
+  "aggregation": "mean across three training seeds",
+  "alternative": "two-sided",
+  "condition_means": [
+    {
+      "cond": "d0",
+      "nll": 5.755943007825984,
+      "ffr": 0.5866666666666668
+    },
+    {
+      "cond": "d1",
+      "nll": 6.004977683946037,
+      "ffr": 0.49
+    },
+    {
+      "cond": "d2",
+      "nll": 7.420569058228726,
+      "ffr": 0.05333333333333331
+    },
+    {
+      "cond": "i1",
+      "nll": 6.308149109554061,
+      "ffr": 0.36999999999999994
+    },
+    {
+      "cond": "i2",
+      "nll": 6.779986074777358,
+      "ffr": 0.16999999999999996
+    },
+    {
+      "cond": "i3",
+      "nll": 6.648353374306933,
+      "ffr": 0.2433333333333333
+    },
+    {
+      "cond": "static",
+      "nll": 5.755000953757612,
+      "ffr": 0.56
+    }
+  ],
+  "all_conditions": {
+    "conditions": [
+      "d0",
+      "d1",
+      "d2",
+      "i1",
+      "i2",
+      "i3",
+      "static"
+    ],
+    "n_conditions": 7,
+    "rho": -0.9642857142857142,
+    "p_value": 0.002777777777777778,
+    "n_permutations": 5040,
+    "n_extreme": 14
+  },
+  "without_d2": {
+    "conditions": [
+      "d0",
+      "d1",
+      "i1",
+      "i2",
+      "i3",
+      "static"
+    ],
+    "n_conditions": 6,
+    "rho": -0.9428571428571428,
+    "p_value": 0.016666666666666666,
+    "n_permutations": 720,
+    "n_extreme": 12
+  }
+}

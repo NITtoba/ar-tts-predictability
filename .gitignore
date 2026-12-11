@@ -1,0 +1,9 @@
+output_dirs
+emilia_split_v1
+wandb
+
+raw-tts-dataset_emilia
+tts-dataset_emilia
+
+*.pyc
+*.wav
