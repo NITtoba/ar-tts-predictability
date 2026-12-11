@@ -4,6 +4,18 @@
 
 音声コーデック Kanade のトークン列に対する可逆表現介入、各条件での AR モデルの学習、負の対数尤度（NLL）と正常生成率（FFR）の評価に使用したコード・設定・集計結果を収録しています。論文に掲載していない補足結果も以下に示します。
 
+## リポジトリの取得
+
+本論文に対応するコード・設定・集計結果は、タグ `paper-v1.0` で公開しています。
+各サブモジュールも特定のコミットに固定しています。
+
+```bash
+git clone --recursive --branch paper-v1.0 https://github.com/NITtoba/ar-tts-predictability.git
+cd ar-tts-predictability
+```
+
+実験環境の構築および各実験の実行手順は、以下の目次から参照してください。
+
 ## 目次
 
 | 内容                               | README                                              |
