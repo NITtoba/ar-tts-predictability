@@ -1,0 +1,9 @@
+[submodule "kanade"]
+	path = kanade
+	url = git@github.com:NITtoba/ar-tts-predictability-kanade.git
+[submodule "axolotl"]
+	path = axolotl
+	url = git@github.com:NITtoba/ar-tts-predictability-axolotl.git
+[submodule "J-HARD-TTS-Eval"]
+	path = J-HARD-TTS-Eval
+	url = git@github.com:NITtoba/ar-tts-predictability-J-HARD-TTS-Eval.git
